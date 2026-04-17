@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'> 
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Css/vehicle.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- NAVBAR -->
+     <nav class="navbar navbar-expand-lg navbar-bg">
+        <div class="container">
+            <!-- Logo -->
+        <a class="navbar-brand text-primary">Safe Carz Limited</a>
+        <!-- toggle button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+    </button>
+            <!-- Nav-links -->
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto ms-auto">
+                 <li class="nav-item"><a class="nav-link custom-link"href="index.html">Home</a></li>
+                   <li class="nav-item"><a class="nav-link custom-link"href="Companies.html">Companies</a></li>
+                  <li nav-item><a class="nav-link custom-link"href="vehicle.html">Vehicle Categories</a></li>
+                  <li class="nav-item"><a class="nav-link custom-link"href="plans.html">Plans</a></li>
+                 <li class="nav-item"><a class="nav-link custom-link"href="about.html">About Us</a></li>
+                  <li class="nav-item"><a class="nav-link custom-link"href="Contact.html">Contact Us</a></li>
+                </ul>
+                 <a href="register.html" class="btn btn register-btn">Register</a>
+             </div>
+     </nav>
+
+    <section class="container py-5">
+        <h2 class="fw-bold">Vehicle Type</h2>
+        <div class="row mt-4 g-3">
+            <div class="col-md-4 col-12">
+                <div class="plan-card text-center" onclick="goToPlansByVehicle('Car')">
+
+                    <h6 class="mt-2">Four Wheelers</h6>
+                </div>
+            </div>
+            <div class="row mt-4 g-3">
+            <div class="col-md-4 col-12">
+                <div class="plan-card text-center" onclick="goToPlansByVehicle('Bike')">
+
+                    <h6 class="mt-2">Two Wheelers</h6>
+                </div>
+        </div>
+        <div class="row mt-4 g-3">
+            <div class="col-md-4 col-12">
+                <div class="plan-card text-center" onclick="goToPlansByVehicle('Commercial')">
+
+                    <h6 class="mt-2">Commercial</h6>
+                </div>
+            </div>
+        </div>
+        <div class="row mt-5" id="VehiclePlans"></div>
+    </section>
+     <script
+       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+           <script src="Javascript/filter.js"></script>
+           <script>
+                displayPlans(plans);
+            </script>
+</body>
+</body>
+</html>

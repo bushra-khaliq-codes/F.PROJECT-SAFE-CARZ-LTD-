@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100vw;
+    background: #fffff6;
+    overflow-x: hidden;
+     font-family:'Poppins', sans-serif;
+}
+.navbar-bg{background-color: #351f96;}
+
+.navbar-nav {
+    font-size: 18px;
+    gap: 20px;
+}
+
+.custom-link {
+    position: relative;
+    color: #ffffff;
+    font-weight: 500;
+    margin: 0 10;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.custom-link:hover {
+    color: #2156b8;
+}
+
+.custom-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    top: 100%;
+    background-color: #2156b8;
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-link:hover::after {
+    width: 100%;
+}
+.register-btn{background-color:#f59e0b;color: #fff;}
+.register-btn:hover{border: 1px solid #f59e0b;color: #fff;}
+@media (max-width: 992px) {
+    .navbar-nav{
+    width: 100%;
+    text-align: center;
+    }
+    .custom-link{
+        display: block;
+        padding: 12px 0;
+
+    }
+    .register-btn{
+        display: block;
+        margin: 20px auto;
+    }
+}
+.card{background-color: #fff;box-shadow:0 5px 20px rgba(0, 0, 0, 0.05); border-radius: 1rem;}
+.custom-select{
+ border-radius: 0.7 rem; padding: 0.6rem;
+}
+.plan-card{background-color: #fff;border-radius: 1rem;padding: 1.2rem;box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);transition: 0.3s;height: 100%;}
+.plan-card:hover{transform: translateY(-5px);}
+.price{font-size: 1.4rem;font-weight: bold;}
+.details{
+    color: #c9a227;font-weight: 500;
+    cursor: pointer;
+}
+     @media (max-width: 768px){
+        h2 {
+            text-align: center;
+        }
+     }

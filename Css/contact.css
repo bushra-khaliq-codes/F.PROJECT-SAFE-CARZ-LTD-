@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100vw;
+    background: #fffff6;
+    overflow-x: hidden;
+     font-family:'Poppins', sans-serif;
+}
+
+.navbar-nav {
+    font-size: 18px;
+    gap: 20px;
+}
+
+.custom-link {
+    position: relative;
+    color: #20272f;
+    font-weight: 500;
+    margin: 0 10;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.custom-link:hover {
+    color: #2156b8;
+}
+
+.custom-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    top: 100%;
+    background-color: #2156b8;
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-link:hover::after {
+    width: 100%;
+}
+.register-btn{background-color:#f59e0b;color: #fff;}
+.register-btn:hover{border: 1px solid #f59e0b;color: #fff;}
+@media (max-width: 992px) {
+    .navbar-nav{
+    width: 100%;
+    text-align: center;
+    }
+    .custom-link{
+        display: block;
+        padding: 12px 0;
+
+    }
+    .register-btn{
+        display: block;
+        margin: 20px auto;
+    }
+}
+.hero-section {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.05),rgba(133, 133, 133, 0.45)), url(/Images/city-5156636_640.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+/* .hero-section::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(2, 6, 23, 0.6); */
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 3rem);
+    text-shadow: 3px 8px 25px rgba(0, 0, 0, 0.583);
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.hero-text {
+    color: #ffffff;
+    text-shadow: 3px 8px 25px rgba(0, 0, 0, 0.583);
+    font-size: clamp(0.9rem, 5vw, 1.1rem);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* .hero-btn { */
+    /* background-color: #f59e0b; */
+    /* padding: 0.7rem 1.5rem; */
+    /* border-radius: 0.5rem; */
+    /* font-weight: 600; */
+/* } */
+
+.hero-btn:hover {
+    border: 1px solid #f59e0b;
+    color: #dfdde5;
+}
+
+.contact-card {
+    min-height: 260px;
+    min-width: 200px;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+}
+
+.contact-card:hover {
+    box-shadow: 0px 5px 6px #1e3a8a,
+     0px 5px 6px #6d28d9;
+}
+
+.icon {
+    height: 35px;
+    width: 35px;
+    background: linear-gradient(135deg, #1e3a8a, #6d28d9);
+    color: #ffffff;
+    border-radius: 50%;
+}
+
+.icon i {
+    font-size: 20px;
+}
+
+.name {
+    letter-spacing: 0.5px;
+font-size: 1.25rem;
+    font-weight: 600;
+    color:#0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.c-text {
+    min-height: 70px;
+    color: #838383;
+    font-size: 0.85rem;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+    flex-grow: 1;
+}
+.c-text2 {
+    font-size: 0.80rem;
+    color: #f59e0b;
+    text-align: center;
+}
+.iframe{box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);}
