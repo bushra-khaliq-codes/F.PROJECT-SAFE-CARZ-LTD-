@@ -7,76 +7,211 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="Css/companies.css">
-    <title>Document</title>
+    <title>SafeCarzLimited/companies</title>
 </head>
 <body>
-<!-- NAVBAR -->
-     <nav class="navbar navbar-expand-lg navbar-bg">
-        <div class="container">
-            <!-- Logo -->
-        <a class="navbar-brand text-primary">Safe Carz Limited</a>
-        <!-- toggle button -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-    </button>
-            <!-- Nav-links -->
-             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav mx-auto ms-auto">
-                 <li class="nav-item"><a class="nav-link custom-link"href="index.html">Home</a></li>
-                   <li class="nav-item"><a class="nav-link custom-link"href="Companies.html">Companies</a></li>
-                  <li nav-item><a class="nav-link custom-link"href="vehicle.html">Vehicle Categories</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="plans.html">Plans</a></li>
-                 <li class="nav-item"><a class="nav-link custom-link"href="about.html">About Us</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="Contact.html">Contact Us</a></li>
-                </ul>
-                <a href="register.html" class="btn btn register-btn">Register</a>
-             </div>
-     </nav>
+   <!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html">
+       <img src="Images/Safe-Carz-logo.png" alt="logo" class="logo-img">
+      <span class="brand-text">SafeCarz <span class="brand-accent">Limited</span></span>
+    </a>
 
-    <section class="container" py-5>
-        <h2 class="fw-bold">Insurance Companies</h2>
-        <div class="row g-3">
-            <div class="col-md-6">
-                <div class="plan-card" onclick="goToPlansByCompany('Zurich')">
-                    <h5>Zurich</h5>
-                    <p class="text-muted small">Trusted reliable insurance</p>
-                    <span class="details">View Plans</span>
+    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggler">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarToggler">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+        <li class="nav-item"><a class="nav-link" href="vehicle.html">Vehicle Category</a></li>
+        <li class="nav-item"><a class="nav-link" href="plans.html">Plans</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="d-flex">
+        <a class="btn-register" href="register.html">Register Now</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<section class="hero-section position-relative overflow-hidden d-flex align-items-center">
+    <div class="gold-aura"></div>
+    <div class="dark-accent-shape"></div>
+
+    <div class="container position-relative">
+        <div class="row align-items-center min-vh-100 py-5">
+            
+            <div class="col-lg-6 text-center text-lg-start">
+                <div class="hero-badge mb-3 d-inline-block">
+                    <span class="pulse-icon"></span>
+                    <span class="badge-text">Direct Vehicle Brokerage</span>
+                </div>
+                
+                <h1 class="hero-title display-3 fw-bold mb-4">
+                    Our Trusted <span class="gold-text-gradient">Insurance Partners</span>
+                </h1>
+                
+                <p class="hero-lead mb-5">
+                    Everything for your Auto, all in one premium hub. 
+                    Drive smarter with insurance solutions tailored for the modern road.
+                </p>
+
+                <div class=" flex-column justify-content-center justify-content-lg-start">
+                    <a href="plans.html" class="btn-modern btn-gold">
+                        Discover Plans from Top Companies <i class="bi bi-chevron-right ms-2"></i>
+                    </a>
+                </div>
+
+                <div class="hero-trust mt-5 d-flex align-items-center justify-content-center justify-content-lg-start gap-4">
+                    <div class="trust-stat">
+                        <span class="d-block h4 fw-bold mb-0">24/7</span>
+                        <small class="text-muted">Fast Claims</small>
+                    </div>
+                    
+                    <div class="trust-stat">
+                        <span class="d-block h4 fw-bold mb-0">50+</span>
+                        <small class="text-muted">Global Partners</small>
+                    </div>
                 </div>
             </div>
-<div class="col-md-6">
-                <div class="plan-card" onclick="goToPlansByCompany('Allianz')">
-                    <h5>Allianz</h5>
-                    <p class="text-muted small">Leading insurance provider</p>
-                    <span class="details">View Plans</span>
-                </div>
-            </div>
-  <div class="col-md-6">
-                <div class="plan-card" onclick="goToPlansByCompany('AutoGuard')">
-                    <h5>AutoGuard</h5>
-                    <p class="text-muted small">Reliable car and Bike insurance</p>
-                    <span class="details">View Plans</span>
-                </div>
-            </div>
- <div class="col-md-6">
-                <div class="plan-card" onclick="goToPlansByCompany('Star')">
-                    <h5>Star</h5>
-                    <p class="text-muted small">Reliable commercial insurance</p>
-                    <span class="details">View Plans</span>
-                </div>
-            </div>
-<div class="col-md-6">
-                <div class="plan-card" onclick="goToPlansByCompany('Takaful')">
-                    <h5>Takaful</h5>
-                    <p class="text-muted small">Reliable car bike and commercial insurance</p>
-                    <span class="details">View Plans</span>
+
+            <div class="col-lg-6 d-none d-lg-block position-relative">
+                <div class="hero-visual-wrap">
+                    <div class="main-glass-card">
+                        <img src="Images/hero-img-1.jpg" alt="Luxury Car" class="img-fluid rounded-4">
+                    </div>
+                    
+                    </div>
                 </div>
             </div>
 
         </div>
-        <div class="row mt-5" id="CompanyPlans"></div>
-    </section>
+    </div>
+</section>
+<section class="companies-selection-sec py-5">
+    <div class="container mt-5">
+        <div class="text-center mb-5">
+            <h2 class="selection-title fw-bold">Select an <span class="gold-text">Insurance Provider</span></h2>
+            <p class="selection-text">Choose a partner to view their specialized vehicle plans.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center" id="company-container">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="selection-card" onclick="selectCompany( 'Zurich')">
+                    <div class="select-indicator"><i class="bi bi-check-lg"></i></div>
+                    <div class="card-icon"><i class="bi bi-building"></i></div>
+                    <h3 class="comp-name">Zurich</h3>
+                    <p class="comp-tag">Global Trusted Partner</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="selection-card" onclick="selectCompany( 'Allianz')">
+                    <div class="select-indicator"><i class="bi bi-check-lg"></i></div>
+                    <div class="card-icon"><i class="bi bi-globe"></i></div>
+                    <h3 class="comp-name">Allianz</h3>
+                    <p class="comp-tag">Global Trusted Partner</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="selection-card" onclick="selectCompany( 'Takaful')">
+                    <div class="select-indicator"><i class="bi bi-check-lg"></i></div>
+                    <div class="card-icon"><i class="bi bi-shield-check"></i></div>
+                    <h3 class="comp-name">Takaful</h3>
+                    <p class="comp-tag">Shariah Compliant</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="selection-card" onclick="selectCompany( 'Star')">
+                    <div class="select-indicator"><i class="bi bi-check-lg"></i></div>
+                    <div class="card-icon"><i class="bi bi-stars"></i></div>
+                    <h3 class="comp-name">Star</h3>
+                    <p class="comp-tag">Affordable Solutions</p>
+                </div>
+            </div>
+<div class="col-12 col-sm-6 col-lg-3">
+                <div class="selection-card" onclick="selectCompany( 'Autoguard')">
+                    <div class="select-indicator"><i class="bi bi-check-lg"></i></div>
+                    <div class="card-icon"><i class="bi bi-car-front"></i></div>
+                    <h3 class="comp-name">AutoGuard</h3>
+                    <p class="comp-tag">Affordable Solutions</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+       <footer class="footer-section">
+  <div class="container">
+    <div class="row pt-5 pb-4">
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Safe Carz<span class="gold-text"> Limited</span></h5>
+        <p class="f-text">Reliable car and bike insurance solutions. We provide fast, secure, and affordable plans tailored for your peace of mind.</p>
+        <div class="social-links mt-4">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Quick Links</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="plans.html">Insurance Plans</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Services</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="#">Car Insurance</a></li>
+          <li><a href="#">Bike Insurance</a></li>
+          <li><a href="#">Road Assistance</a></li>
+          <li><a href="#">Claims Support</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Get In Touch</h5>
+        <div class="contact-item mb-3">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>Karachi, Pakistan</span>
+        </div>
+        <div class="contact-item mb-3">
+          <i class="bi bi-envelope-fill"></i>
+          <span>info@safecarzlimited.com</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <span>021-45637784</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom border-top border-secondary pt-4 pb-2">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 copyright-text">&copy; 2026 Safe Carz Limited. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#" class="footer-link-small me-3">Privacy Policy</a>
+          <a href="#" class="footer-link-small">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
      <script
        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
-           <script src="Javascript/filter.js"></script>
+           <script src="Javascript/company.js"></script>
 </body>
 </html>

@@ -7,130 +7,232 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 <link rel="stylesheet" href="Css/contact.css">
-    <title>Safe Carz Ltd</title>
-    <!-- NAVBAR -->
-     <nav class="navbar navbar-expand-lg bg-transparent">
-        <div class="container">
-            <!-- Logo -->
-        <a class="navbar-brand text-primary">Safe Carz Limited</a>
-        <!-- toggle button -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
+    <title>SafeCarzLtd/Contact us</title>
+   <!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html">
+       <img src="Images/Safe-Carz-logo.png" alt="logo" class="logo-img">
+      <span class="brand-text">SafeCarz <span class="brand-accent">Limited</span></span>
+    </a>
+
+    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggler">
+      <span class="navbar-toggler-icon"></span>
     </button>
-            <!-- Nav-links -->
-             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav mx-auto ms-auto">
-                 <li class="nav-item"><a class="nav-link custom-link"href="index.html">Home</a></li>
-                   <li class="nav-item"><a class="nav-link custom-link"href="Companies.html">Companies</a></li>
-                  <li nav-item><a class="nav-link custom-link"href="vehicle.html">Vehicle Categories</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="plans.html">Plans</a></li>
-                 <li class="nav-item"><a class="nav-link custom-link"href="about.html">About Us</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="Contact.html">Contact Us</a></li>
-                </ul>
-             <a href="register.html" class="btn btn register-btn">Register</a>
-             </div>
-             </nav>
-             <section class="hero-section">
-<div class="container">
-    <div class="row justify-content-center">
-        <!--hero-content-->
-         <div class="col-lg-8">
-            <h1 class="hero-title">Contact Us</h1>
-            <p class="hero-text">Secure your journey with trusted insurance plans</p>
-            </div> 
+
+    <div class="collapse navbar-collapse" id="navbarToggler">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+        <li class="nav-item"><a class="nav-link" href="vehicle.html">Vehicle Category</a></li>
+        <li class="nav-item"><a class="nav-link" href="plans.html">Plans</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="d-flex">
+        <a class="btn-register" href="register.html">Register Now</a>
+      </div>
     </div>
-</div>
-    </section>
-     <section class="contact-sec py-5">
-        <div class="container">
-      <!-- contact cards -->
-       <div class="row text-center g-4 align-items-stretch">
-        <!-- Card 1 -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="contact-card p-4">
-                <div class="icon mb-3">
-                    <i class="bi bi-house"></i>
+  </div>
+</nav>
+   
+<section class="hero-section position-relative d-flex align-items-center">
+    <div class="glow-orb"></div>
+    <div class="container position-relative z-2">
+        <div class="row align-items-center min-vh-100 py-5">
+            <div class="col-lg-6 text-center text-lg-start animate-up">
+                <span class="hero-tag-modern">Trusted Vehicle Insurance</span>
+                <h1 class="hero-title display-3 fw-bold mb-4 mt-3">
+                    Get In <span class="text-gold-gradient">Touch With Safe Carz</span>
+                </h1>
+                <p class="hero-text mb-5">
+                   Have questions about our insurance plans or need
+                    assistance? Our team is here to help you find the protection for your vehicle.
+                </p>
+                <div class=" flex-column justify-content-center justify-content-lg-start">
+                    <a href="contact.html" class="btn-main-gold">Get Support</a>
+          
                 </div>
-                <h5 class="name">Visit Us</h5>
-                <P class=" text small c-text">Visit our office for insurance guidance
-                    and customer support.
-                </P>
-                <p class="c-text2">Shahrah-e-Faisal, karachi</p>
+            </div>
+            
+            <div class="col-lg-6 d-none d-lg-block">
+                <div class="hero-glass-visual animate-float">
+                    <div class="inner-content">
+                        <i class="bi bi-shield-check display-1 text-gold"></i>
+                        <h4 class="mt-3 fw-bold">Premium Protection</h4>
+                        <p class="small opacity-75">Active Security Layer v2.6</p>
+                    </div>
+                </div>
             </div>
         </div>
-<!-- Card2 -->
-                 <div class="col-12 col-md-6 col-lg-3">
-            <div class="contact-card p-4">
-                <div class="icon mb-3">
-                    <i class="bi bi-telephone"></i>
+    </div>
+</section>
+
+<section id="contact" class="contact-section py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-7">
+                <div class="contact-card animate-up">
+                    <div class="form-header text-center mb-5">
+                        <h2 class="fw-bold h1">Send Us a <span class="text-gold">Message</span></h2>
+                        <p class="text-muted">We usually respond within 2 hours.</p>
+                    </div>
+                    <form class="needs-validation" novalidate>
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label for="FullName" class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control custom-input" id="FullName" placeholder="Full Name" required minlength="3">
+                                <div class="invalid-feedback">Please enter your full name (min 3 chars).</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-semibold">Email Address</label>
+                                <input type="email" class="form-control custom-input" id="email" placeholder="person@example.com" required>
+                                <div class="invalid-feedback">Please provide a valid email.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label fw-semibold">Subject</label>
+                                <select class="form-select custom-input" id="subject" required>
+                                    <option value="" selected disabled>Choose a topic...</option>
+                                    <option value="1">Insurance Quotes</option>
+                                    <option value="2">Claims Support</option>
+                                    <option value="3">Partnership</option>
+                                </select>
+                                <div class="invalid-feedback">Please select a subject.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label fw-semibold">Message</label>
+                                <textarea class="form-control custom-input" id="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                                <div class="invalid-feedback">Message cannot be empty.</div>
+                            </div>
+                            <div class="col-12 text-center mt-5">
+                                <button type="submit" class="btn-send-gold w-100">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
                 </div>
-                <h5 class="name">Call Us</h5>
-                <P class="text small c-text">Our support team is available Monday to
-                    Saturday, 9:00 AM - 6:00 PM to assist you.
-                </P>
-                <p class="c-text2">+92 387 1234567</p>
-            </div>
-                 </div>
-               <!-- Card3 -->
-                 <div class="col-12 col-md-6 col-lg-3">
-            <div class="contact-card p-4">
-                <div class="icon mb-3">
-                    <i class="bi bi-envelope"></i>
-                </div>
-                <h5 class="name">Contact Us</h5>
-                <P class="text small c-text">Send us your quries anytime. We
-                    respond Within 24 hours. </P>
-                <p class="c-text2">Support@safecarz.com</p>
-            </div>
-                 </div>
-<!-- card4 -->
-                 <div class="col-12 col-md-6 col-lg-3">
-            <div class="contact-card p-4">
-                <div class="icon mb-3">
-                    <i class="bi bi-info-circle  "></i>
-                </div>
-                <h5 class="name">Further Details</h5>
-                <P class="text small c-text">Learn more about our services, polices, or claims.
-                </P>
-                <p class="c-text2">We are here to help you anytime</p>
             </div>
         </div>
-            </div>
-                 </div>
-      </section>
-      <section class="Map-sec py-5">
-        <div class="container">
-            <div class="row g-3">
-                <!-- left side -->
-                <div class="col-lg-6 mb-4">
-                   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.476265661482!2d67.1090841753606!3d24.881731177915245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33eafe2ecc311%3A0x8213daf29adc6923!2sShahra-e-Faisal%2C%20Pakistan!5e0!3m2!1sen!2s!4v1776064863450!5m2!1sen!2s" width="100%" height="350" style="border:0; border-radius: 12px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</section>
+
+<section class="location-section py-5 shadow-sm">
+    <div class="container py-lg-5">
+        <div class="row g-4 align-items-center">
+            
+            <div class="col-lg-4">
+                <div class="contact-info-card p-4 shadow-sm h-100">
+                    <div class="badge-modern mb-3 text-uppercase small fw-bold">
+                        <i class="bi bi-geo-alt-fill me-2"></i> Our Headquarters
+                    </div>
+                    <h2 class="fw-bold mb-3" style="color: var(--primary-navy);">Find Us in <span class="text-gold">Karachi</span></h2>
+                    <p class="text-muted mb-4">Visit our main office for expert consultation and personalized insurance assistance.</p>
+                    
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="info-icon me-3"><i class="bi bi-building"></i></div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Address</h6>
+                            <small class="text-muted">Safe Carz Tower, Main Shahrah-e-Faisal, Karachi, Pakistan</small>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="info-icon me-3"><i class="bi bi-telephone"></i></div>
+                        <div>
+                            <h6 class="mb-0 fw-bold">Phone</h6>
+                            <small class="text-muted">+92 300 23552 SAFE-CARZ</small>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/Shahrah-e-Faisal,+Karachi" target="_blank" class="btn-modern btn-navy-outline w-100">
+                        Get Directions <i class="bi bi-box-arrow-up-right ms-2"></i>
+                    </a>
                 </div>
-                <!-- right side -->
-                 <div class="col-lg-6 mb-4">
-                    <div class="contact-c p-4 mb-3">
-                        <h6>Call instantly</h6>
-                        <p>call directly with our support team</p>
-                        <a href="+02145612345" class="btn btn c-button">Call Now</a>
-                    </div>
-                    <div class="contact-c p-4 mb-3">
-                        <h6>WhatsApp</h6>
-                        <p>Chat with us for quick help</p>
-                        <a href="+92387 1234567" class="btn btn c-button">Start Chat</a>
-                    </div>
-                    <div class="contact-c p-4 mb-3">
-                        <h6>Email Us</h6>
-                        <p>Send your queries anytime</p>
-                        <a href="mailto: support@safecarz.com" class="btn btn c-button">Send Email</a>
-                    </div>
-                    </div>
-                 </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="map-wrapper shadow-lg overflow-hidden">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d231760.320141639!2d66.82582098495475!3d24.8607343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e0660293b57%3A0xad6048a1b6951307!2sKarachi%2C%20Pakistan!5e0!3m2!1sen!2s!4v1715000000000!5m2!1sen!2s" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
             </div>
 
         </div>
-      </section>
-</head>
-<body>
+    </div>
+</section>
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="row pt-5 pb-4">
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Safe Carz<span class="gold-text"> Limited</span></h5>
+        <p class="f-text">Reliable car and bike insurance solutions. We provide fast, secure, and affordable plans tailored for your peace of mind.</p>
+        <div class="social-links mt-4">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Quick Links</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="plans.html">Insurance Plans</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Services</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="#">Car Insurance</a></li>
+          <li><a href="#">Bike Insurance</a></li>
+          <li><a href="#">Road Assistance</a></li>
+          <li><a href="#">Claims Support</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Get In Touch</h5>
+        <div class="contact-item mb-3">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>Karachi, Pakistan</span>
+        </div>
+        <div class="contact-item mb-3">
+          <i class="bi bi-envelope-fill"></i>
+          <span>info@safecarzlimited.com</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <span>021-45637784</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom border-top border-secondary pt-4 pb-2">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 copyright-text">&copy; 2026 Safe Carz Limited. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#" class="footer-link-small me-3">Privacy Policy</a>
+          <a href="#" class="footer-link-small">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
     <script
        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+       <script src="Javascript/contact.js"></script>
 </body>
 </html>

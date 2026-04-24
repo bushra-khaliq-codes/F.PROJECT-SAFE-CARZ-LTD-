@@ -7,64 +7,207 @@
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="Css/vehicle.css">
-    <title>Document</title>
+    <title>SafeCarzLimited/vehicle Category</title>
 </head>
 <body>
-<!-- NAVBAR -->
-     <nav class="navbar navbar-expand-lg navbar-bg">
-        <div class="container">
-            <!-- Logo -->
-        <a class="navbar-brand text-primary">Safe Carz Limited</a>
-        <!-- toggle button -->
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top custom-navbar">
+  <div class="container"> <a class="navbar-brand" href="index.html">
+      <img src="Images/Safe-Carz-logo.png" alt="logo" class="logo-img">
+      <span class="brand-text">SafeCarz <span class="brand-accent">Limited</span></span>
+    </a>
+
+    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggler">
+      <span class="navbar-toggler-icon"></span>
     </button>
-            <!-- Nav-links -->
-             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav mx-auto ms-auto">
-                 <li class="nav-item"><a class="nav-link custom-link"href="index.html">Home</a></li>
-                   <li class="nav-item"><a class="nav-link custom-link"href="Companies.html">Companies</a></li>
-                  <li nav-item><a class="nav-link custom-link"href="vehicle.html">Vehicle Categories</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="plans.html">Plans</a></li>
-                 <li class="nav-item"><a class="nav-link custom-link"href="about.html">About Us</a></li>
-                  <li class="nav-item"><a class="nav-link custom-link"href="Contact.html">Contact Us</a></li>
-                </ul>
-                 <a href="register.html" class="btn btn register-btn">Register</a>
-             </div>
-     </nav>
 
-    <section class="container py-5">
-        <h2 class="fw-bold">Vehicle Type</h2>
-        <div class="row mt-4 g-3">
-            <div class="col-md-4 col-12">
-                <div class="plan-card text-center" onclick="goToPlansByVehicle('Car')">
+    <div class="collapse navbar-collapse" id="navbarToggler">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="companies.html">Companies</a></li>
+        <li class="nav-item"><a class="nav-link" href="vehicle.html">Vehicle Category</a></li>
+        <li class="nav-item"><a class="nav-link" href="plans.html">Plans</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
 
-                    <h6 class="mt-2">Four Wheelers</h6>
+      <div class="d-flex">
+        <a class="btn-register" href="register.html">Register Now</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-section position-relative overflow-hidden">
+    <div class="bg-gold-glow"></div>
+    
+    <div class="container">
+        <div class="row align-items-center min-vh-100 py-5">
+            
+            <div class="col-lg-6">
+                <div class="hero-content text-center text-lg-start animate-fade-in">
+                    <div class="category-badge mb-3">
+                        <span class="gold-dot"></span>
+                        <span class="badge-text">Premium Categories</span>
+                    </div>
+                    
+                    <h1 class="hero-title display-3 fw-bold mb-4">
+                    Customized Coverage <span class="gold-text-gradient">for Every Vehicle</span>
+                </h1>
+                       
+                    
+                    <p class="hero-text-lead mb-5">
+                        Everything for your Auto, all in one hub. Explore specialized insurance plans for cars, bikes, and commercial fleets.
+                    </p>
+                    
+                    <div class="d-flex flex-column flex-sm-row gap-3 hero-btns justify-content-center justify-content-lg-start">
+                        <a href="plans.html" class="btn-hero btn-main-gold">View Companies</a>
+                       
+                    </div>
                 </div>
             </div>
-            <div class="row mt-4 g-3">
-            <div class="col-md-4 col-12">
-                <div class="plan-card text-center" onclick="goToPlansByVehicle('Bike')">
 
-                    <h6 class="mt-2">Two Wheelers</h6>
-                </div>
-        </div>
-        <div class="row mt-4 g-3">
-            <div class="col-md-4 col-12">
-                <div class="plan-card text-center" onclick="goToPlansByVehicle('Commercial')">
-
-                    <h6 class="mt-2">Commercial</h6>
+            <div class="col-lg-6 d-none d-lg-block">
+                <div class="hero-visual-container">
+                    <div class="glass-morph-card animate-float">
+                        <img src="Images/vehicle-cat.jpg" 
+                             alt="Featured Vehicle" class="img-fluid rounded-custom shadow-lg">
+                        
+                        <div class="floating-badge top-right">
+                            <i class="bi bi-shield-fill-check gold-text"></i>
+                            <span>Verified Protection</span>
+                        </div>
+                    </div>
                 </div>
             </div>
+
         </div>
-        <div class="row mt-5" id="VehiclePlans"></div>
-    </section>
+    </div>
+</section>
+
+    <section class="vehicle-selection-sec py-5">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold section-title">Vehicle <span class="gold-text">Category</span></h2>
+      <p class="vehicle-text">Select your vehicle type to see tailored insurance plans</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="vehicle-card active" onclick="selectVehicle( 'All')">
+          <div class="wheeler-icon-box">
+            <img src="Images/car.png" class="img-fluid" alt="all vehicles">
+          </div>
+          <h4 class="v-card-h">All Vehicles</h4>
+          <p class="v-card-p">Comprehensive view of all available plans</p>
+          <div class="select-badge">Selected</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="vehicle-card" onclick="selectVehicle( 'Four Wheeler')">
+          <div class="wheeler-icon-box">
+            <img src="Images/car.png" class="img-fluid" alt="four wheelers">
+          </div>
+          <h4 class="v-card-h">Four Wheelers</h4>
+          <p class="v-card-p">Cars, SUVs, and personal 4-wheeled vehicles</p>
+          <div class="select-badge">Selected</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="vehicle-card" onclick="selectVehicle('Two Wheeler')">
+          <div class="wheeler-icon-box">
+            <img src="Images/bikelogo.png" class="img-fluid" alt="two wheelers">
+          </div>
+          <h4 class="v-card-h">Two Wheelers</h4>
+          <p class="v-card-p">Bikes, Scooters, and Two-wheeled rides</p>
+          <div class="select-badge">Selected</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="vehicle-card" onclick="selectVehicle( 'Commercial')">
+          <div class="wheeler-icon-box">
+            <img src="Images/commerciallogo.png" class="img-fluid" alt="commercial">
+          </div>
+          <h4 class="v-card-h">Commercial</h4>
+          <p class="v-card-p">Trucks, Vans, and specialized fleet vehicles</p>
+          <div class="select-badge">Selected</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 g-4" id="vehicleCardsOutput"></div>
+  </div>
+</section>
+<footer class="footer-section">
+  <div class="container">
+    <div class="row pt-5 pb-4">
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Safe Carz<span class="gold-text"> Limited</span></h5>
+        <p class="f-text">Reliable car and bike insurance solutions. We provide fast, secure, and affordable plans tailored for your peace of mind.</p>
+        <div class="social-links mt-4">
+          <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Quick Links</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="plans.html">Insurance Plans</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Services</h5>
+        <ul class="list-unstyled footer-list">
+          <li><a href="#">Car Insurance</a></li>
+          <li><a href="#">Bike Insurance</a></li>
+          <li><a href="#">Road Assistance</a></li>
+          <li><a href="#">Claims Support</a></li>
+        </ul>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <h5 class="f-title mb-4">Get In Touch</h5>
+        <div class="contact-item mb-3">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>Karachi, Pakistan</span>
+        </div>
+        <div class="contact-item mb-3">
+          <i class="bi bi-envelope-fill"></i>
+          <span>info@safecarzlimited.com</span>
+        </div>
+        <div class="contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <span>021-45637784</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom border-top border-secondary pt-4 pb-2">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0 copyright-text">&copy; 2026 Safe Carz Limited. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <a href="#" class="footer-link-small me-3">Privacy Policy</a>
+          <a href="#" class="footer-link-small">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
      <script
        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
-           <script src="Javascript/filter.js"></script>
-           <script>
-                displayPlans(plans);
-            </script>
+           <script src="Javascript/vehicle.js"></script>
 </body>
 </body>
 </html>
